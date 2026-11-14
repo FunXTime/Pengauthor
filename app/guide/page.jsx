@@ -177,7 +177,7 @@ export default function OverviewPage() {
         </p>
 
         <p>
-          You can share a note by sending its link. A link can contain a permanent long hash or a temporary short code, which resembles the note.
+          To share a note, you first need to <strong>shorten its link</strong>. Your note is saved temporarily, and you get a short link ending in a four-character code. Anybody with that link can view the note.
         </p>
 
         <GuideImage src="/guide/sample-note.png" />
@@ -189,12 +189,12 @@ export default function OverviewPage() {
         <GuideImage src="/guide/note-options.png" />
       </section>
 
-      <Accordion title="The note link is too long! How can I shorten it?">
-        The hashed note link is indeed very lengthy. To shorten it, simply use the <strong>Shorten URL</strong> button next to the note link. This will save your note on an internal database temporarily, and your link will be shortened to just a four-digit code.
+      <Accordion title="How do I get a link to my note?">
+        Write your note, then use the <strong>Shorten link</strong> button next to the link box. Once the link is ready, the button turns into <strong>Copy link</strong>, which you can use to copy the link and share it. Until you shorten your note, there is no link to share.
       </Accordion>
 
       <Accordion title="How long is a note saved for?">
-        If you share a note using its super-lengthy hashed link, the note's contents are stored in this hash and hence the link is permanent. On the other hand, a four-digit code of a shortened link expires after 30 days from its creation. It may take up to 15 minutes to complete the deletion on the 30th day of a note.
+        A shortened note link expires after 90 days from its creation. It may take up to 15 minutes to complete the deletion on the 30th day of a note. After that, the link will show an invalid note page.
       </Accordion>
 
       <Accordion title="Can I overlay the note across windows on my device?">
@@ -203,7 +203,7 @@ export default function OverviewPage() {
       </Accordion>
 
       <Accordion title="Can I edit the contents of a note?">
-        If you edit the contents of a note, a new note link is generated regardless of whether the note had a shortened URL. Once a note's URL is shortened, its contents cannot be changed. If you edit the contents of such a note, you'll need to shorten the URL again. In other words, you'll need to regenerate a new note code if you make a change to such a note.
+        Once a note's link is shortened, its contents cannot be changed. If you edit a note that has already been shortened, its link is removed from the page, and you'll need to shorten it again to get a new link. The old link will keep showing the old contents. Also, your edits are not saved in the page address, so reloading the page will discard them. Remember to shorten the link before you leave!
       </Accordion>
     </div>
   );

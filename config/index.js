@@ -15,7 +15,7 @@ export const PALETTES = main.palettes;
 export const CURRENT_PALETTE = main.currentPalette;
 export const DEFAULT_GENERATOR_DATA = structuredClone(main.defaultGeneratorData);
 export const GLOBAL_TAGS = main.evergreenTags;
-export const DEFAULT_NOTE_HASH = main.defaultNote;
+export const DEFAULT_NOTE = structuredClone(main.defaultNote);
 
 import checkup from "./checkup.json";
 export const CHECKUP_QUESTIONS = checkup;

@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Icon from "@/components/Icon";
-import { DEFAULT_NOTE_HASH } from "@/config";
 import packageData from "../package.json";
 
 export default function Sidebar({ pages }) {
@@ -129,7 +128,7 @@ export default function Sidebar({ pages }) {
                 const isActive = pathname === "/note" || pathname.startsWith("/note/");
                 return (
                   <Link
-                    href={`/note/${DEFAULT_NOTE_HASH}`}
+                    href={`/note`}
                     className={`flex w-full items-center gap-3 rounded-xl px-3 py-1.5 text-sm transition-all ${
                       isActive
                         ? "bg-panel-raised text-ink"

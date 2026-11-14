@@ -1,7 +1,7 @@
 [
   {
     "type": "paragraph",
-    "content": "<strong>The Fire Vikings have officially welcomed Twilight as their newest leader, marking the beginning of an exiting new chapter for the army.</strong> Through his dedication, consistency, and hard work, Twilight has earned the opportunity to lead one of the community's rising armies.",
+    "content": "<strong>The Fire Vikings have officially welcomed Twilight as their newest leader, marking the beginning of an exiting new chapter for the army.</strong> Through her dedication, consistency, and hard work, Twilight has earned the opportunity to lead one of the community's rising armies.",
     "settings": { "type": "PLAIN" }
   },
 
@@ -73,7 +73,7 @@
 
   {
     "type": "paragraph",
-    "content": "<span style=\"color: #008000;\"><strong>GreenVege</strong></span><br>Reporter-in-Training",
+    "content": "<span style=\"color: #008000;\">GreenVege</span><br>Reporter-in-Training",
     "settings": { "type": "PLAIN", "align": "center" }
   }
 ]

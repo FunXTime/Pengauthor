@@ -2,30 +2,25 @@
 
 import { useState } from "react";
 import { REPORTERS } from "@/config";
-import { notes } from "@/lib/supabase";
-import { encodeNote } from "@/lib/notes";
+import { createShortLink } from "@/lib/notes";
 import PiP from "./pip";
 import { openPiP, updatePiP, isPiPOpen } from "@/lib/pip";
 import MonacoEditor from "@/components/MonacoEditor";
 import Button from "@/components/Button";
 import Icon from "@/components/Icon";
+import { showToast } from "@/components/Toast";
+
+const SITE_URL = "https://cpa-pengauthor.vercel.app";
 
 export default function Form({
   initialNote,
-  initialIdentifier,
-  initialShortCode
+  initialCode = null
 }) {
   const [note, setNote] = useState(initialNote);
   const [copied, setCopied] = useState(false);
-  const [shortCode, setShortCode] = useState(
-    initialShortCode
-      ? initialIdentifier
-      : null
-  );
-  const [hash, setHash] = useState(() => encodeNote(initialNote));
-  const displayedUrl = shortCode
-    ? `https://cpa-pengauthor.vercel.app/note/${shortCode}`
-    : `https://cpa-pengauthor.vercel.app/note/${hash}`;
+  const [shortening, setShortening] = useState(false);
+  const [shortCode, setShortCode] = useState(initialCode);
+  const shortUrl = shortCode ? `${SITE_URL}/note/${shortCode}` : null;
 
   function updateNote(changes) {
     const updated = {
@@ -33,14 +28,32 @@ export default function Form({
       ...changes,
       date: new Date().toISOString()
     };
-    const nextHash = encodeNote(updated);
     setNote(updated);
-    setHash(nextHash);
-    setShortCode(null);
-    window.history.replaceState(null, "", `/note/${nextHash}`);
+    if (shortCode) {
+      setShortCode(null);
+      window.history.replaceState(null, "", "/note");
+    }
     if (isPiPOpen()) updatePiP(PiP, {
       note: updated
     });
+  }
+
+  async function shorten() {
+    setShortening(true);
+    try {
+      const { code, note: savedNote } = await createShortLink(note);
+      setNote(savedNote);
+      setShortCode(code);
+      window.history.replaceState(null, "", `/note/${code}`);
+      if (isPiPOpen()) updatePiP(PiP, {
+        note: savedNote
+      });
+    } catch (error) {
+      console.error(error);
+      showToast("The link could not be shortened. Please try again!", "DANGER", undefined, 4000);
+    } finally {
+      setShortening(false);
+    }
   }
 
   return (
@@ -104,42 +117,30 @@ export default function Form({
 
       <div className="flex w-full flex-col gap-3 pt-4 sm:flex-row sm:items-center sm:gap-4">
         <code
-          className={`min-w-0 w-full truncate rounded-xl border border-edge bg-panel px-3 py-2 text-sm ${
-            shortCode ? "sm:flex-[2]" : "sm:flex-[4]"
-          }`}
+          className="min-w-0 w-full truncate rounded-xl border border-edge bg-panel px-3 py-2 text-sm sm:flex-[3]"
         >
-          {displayedUrl}
+          {shortUrl ?? "Shorten your note to get a shareable link"}
         </code>
 
         <div className="flex w-full flex-col gap-3 sm:w-auto sm:shrink-0 sm:flex-row">
-          <Button
-            icon="copy"
-            className="w-full sm:w-auto"
-            onClick={async () => {
-              await navigator.clipboard.writeText(
-                displayedUrl.replace(
-                  "cpa-pengauthor…",
-                  "https://cpa-pengauthor.vercel.app"
-                )
-              );
-              setCopied(true);
-              setTimeout(() => {
-                setCopied(false);
-              }, 1000);
-            }}
-          >
-            {copied ? "Copied!" : "Copy link"}
-          </Button>
-
-          {!shortCode && (
+          {shortCode ? (
+            <Button
+              icon="copy"
+              className="w-full sm:w-auto"
+              onClick={async () => {
+                await navigator.clipboard.writeText(shortUrl);
+                setCopied(true);
+                setTimeout(() => setCopied(false), 1000);
+              }}
+            >
+              {copied ? "Copied!" : "Copy link"}
+            </Button>
+          ) : (
             <Button
               icon="publish"
               className="w-full sm:w-auto"
-              onClick={async () => {
-                const code = await notes.createShortLink(encodeNote(note));
-                setShortCode(code);
-                window.history.replaceState(null, "", `/note/${code}`);
-              }}
+              loading={shortening}
+              onClick={shorten}
             >
               Shorten link
             </Button>

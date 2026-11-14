@@ -1,6 +1,14 @@
-import { redirect } from "next/navigation";
-import { DEFAULT_NOTE_HASH } from "@/config";
+import Form from "./Form";
+import { DEFAULT_NOTE } from "@/config";
 
 export default function NotePage() {
-  redirect(`/note/${DEFAULT_NOTE_HASH}`);
+  return (
+    <Form
+      initialNote={{
+        ...DEFAULT_NOTE,
+        date: new Date().toISOString()
+      }}
+      initialCode={null}
+    />
+  );
 }

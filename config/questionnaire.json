@@ -16,7 +16,7 @@
     "Could the circumstances that led to your army's closure have been avoided?",
     "Do you believe that your army can reopen in the future? If yes, under what conditions?",
     "How do you feel this development will shape the army's history?",
-    "What are you planning for your personal future in the army community?",
+    "What are you planning for your personal future on the army community?",
     "Where do you see your army's members going? How do your troops feel following the closure?",
     "Is there anything else that you would like to add?"
   ],
@@ -136,8 +136,8 @@
     "Looking back, is there anything you would have done differently?",
     "What was the biggest challenge you faced during your time as a leader?",
     "What was your favorite memory from your time in [army]?",
-    "Who were the people that had the biggest impact on your journey?",
-    "Do you think your journey in CPA is truly over, or could we expect you return someday?",
+    "Who were the people who had the biggest impact on your journey?",
+    "Do you think your journey in CPA is truly over, or could we expect you to return someday?",
     "What lessons did leadership teach you?",
     "To what extent do you believe that the army community has changed since you joined?",
     "Is there anything that newer generations of troops can learn from your experiences?",
@@ -158,6 +158,20 @@
     "Who do you think deserves more credit for what happened that day?",
     "What lessons can current generations learn from this moment in history?",
     "What was the atmosphere like before, during, and after the event?"
+  ],
+
+  "Characterize That": [
+    "What do you think of the choice of [character choice] for your army?"
+  ],
+
+  "Waddle You Think?": [
+    "What do you think of [event name] on [CPPS]?",
+    "Do you wish something was different in this event?",
+    "Were you expecting this event to happen?",
+    "What are your thoughts on the room decorations across the island?",
+    "Did you try out the [feature name] exclusive to this event?",
+    "Has your army held any fun events during [event name]?",
+    "Do you feel that this iteration of [event name] is better than the previous?"
   ],
 
   "Flag Frenzy": [
