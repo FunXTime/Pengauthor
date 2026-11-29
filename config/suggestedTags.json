@@ -1,6 +1,7 @@
 {
-  "Media Member of the Month": [
-    { "name": "Media Member of the Month" },
+  "Media Members of the Month": [
+    { "name": "Media Members of the Month" },
+    { "name": "Media Members" },
     { "name": "MMOTM" },
     { "name": "Departments" }
   ],
