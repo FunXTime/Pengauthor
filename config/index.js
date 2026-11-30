@@ -26,10 +26,10 @@ export const SITEDATA = sites;
 import questionnaire from "./questionnaire.json";
 export const QUESTIONNAIRE = questionnaire;
 
-import reporterList from "./reporterList.json";
+import reporterList from "./reporters.json";
 export const REPORTERS = reporterList;
 
-import suggestedTags from "./suggestedTags.json";
+import suggestedTags from "./suggested-tags.json";
 export const SUGGESTED_TAGS = suggestedTags;
 
 import DEFAULT from "./thumbnails/DEFAULT.json";
