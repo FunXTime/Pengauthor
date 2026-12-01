@@ -20,9 +20,10 @@ export default function ColorizePage() {
   + `\n`
   + `-->`
   );
+  const [colorHeadings, setColorHeadings] = useState(false);
 
   function colorize() {
-    setHtml(colorizeEntities(html));
+    setHtml(colorizeEntities(html, { colorHeadings }));
   }
 
   return (
@@ -32,6 +33,19 @@ export default function ColorizePage() {
         <p className="mt-2">
           Automatically color the names of armies using this tool. Coloring organization and tournament names could be possible in the future.
         </p>
+
+        <span className="mt-3 flex items-center gap-2 text-sm">
+          <input
+            id="colorHeadings"
+            type="checkbox"
+            checked={colorHeadings}
+            onChange={(event) => setColorHeadings(event.target.checked)}
+            className="h-4 w-4 shrink-0 accent-accent"
+          />
+          <label htmlFor="colorHeadings" className="text-sm">
+            Always color entities in headings
+          </label>
+        </span>
       </div>
 
       <div>
