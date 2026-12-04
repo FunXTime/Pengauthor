@@ -16,12 +16,28 @@
     "designer": "Dino"
   },
   {
+    "for": "Monthly Map Updates",
+    "filename": "Monthly-Map-Updates-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Monthly-Map-Updates-CC-500x281.png",
+    "height": 281,
+    "attachmentId": 82182,
+    "designer": "Master DS"
+  },
+  {
     "for": "Top Five Moments",
     "filename": "Top-Five-Moments-CC.png",
     "src": "https://cparmies.org/wp-content/uploads/2026/07/Top-Five-Moments-CC-500x328.png",
     "height": 328,
     "attachmentId": 76174,
     "designer": "Koloway"
+  },
+  {
+    "for": "A Leader In Action",
+    "filename": "A-Leader-In-Action-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/A-Leader-In-Action-CC-500x281.png",
+    "height": 281,
+    "attachmentId": 82183,
+    "designer": "Master DS"
   },
   {
     "for": "Behind The Scenes",
@@ -38,6 +54,14 @@
     "height": 281,
     "attachmentId": 76206,
     "designer": "Cassie"
+  },
+  {
+    "for": "What If",
+    "filename": "What-If-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/What-If-CC-500x281.png",
+    "height": 281,
+    "attachmentId": 82186,
+    "designer": "Master DS"
   },
   {
     "for": "This Day In History",
@@ -62,5 +86,21 @@
     "height": 329,
     "attachmentId": 76222,
     "designer": "Edu14463"
+  },
+  {
+    "for": "Characterize That",
+    "filename": "Characterize-That-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Characterize-That-CC-500x281.png",
+    "height": 281,
+    "attachmentId": 82180,
+    "designer": "Master DS"
+  },
+  {
+    "for": "Waddle You Think",
+    "filename": "Waddle-You-Think-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Waddle-You-Think-CC-500x281.png",
+    "height": 281,
+    "attachmentId": 82181,
+    "designer": "Master DS"
   }
 ]

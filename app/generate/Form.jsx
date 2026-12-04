@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { getQuestion, getNextQuestion } from "@/lib/questionnaire";
-import getSuggestedTags from "@/lib/suggestedTags";
+import getSuggestedTags from "@/lib/suggested-tags";
 import {
   REPORTERS,
   REPORTER_POSITIONS,

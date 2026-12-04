@@ -3,14 +3,15 @@
     { "name": "Media Members of the Month" },
     { "name": "Media Members" },
     { "name": "MMOTM" },
-    { "name": "Departments" }
+    { "name": "Departments" },
+    { "name": "[Media Member Names…]", "tip": "Use the names of all Media Members" }
   ],
 
-  "New Columns": [
-    { "name": "New Columns" },
+  "Media Update": [
     { "name": "Media Update" },
     { "name": "Media Department" },
-    { "name": "Reporting Team" }
+    { "name": "Reporting Team" },
+    { "name": "[Features…]", "tip": "Mention the feature(s) introduced" }
   ],
 
   "Army Opening": [
