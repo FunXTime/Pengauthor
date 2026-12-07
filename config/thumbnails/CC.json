@@ -8,12 +8,28 @@
     "designer": "Master DS"
   },
   {
+    "for": "Media Update",
+    "filename": "Media-Update-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Media-Update-CC-500x281.png",
+    "height": 281,
+    "attachmentId": 82372,
+    "designer": "Subster and Master DS"
+  },
+  {
     "for": "News Report",
     "filename": "News-Report-CC.png",
     "src": "https://cparmies.org/wp-content/uploads/2026/07/News-Report-CC-500x328.png",
     "height": 328,
     "attachmentId": 76170,
     "designer": "Dino"
+  },
+  {
+    "for": "Battle Report",
+    "filename": "Battle-Report-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Battle-Report-CC-500x281.png",
+    "height": 281,
+    "attachmentId": 82374,
+    "designer": "Master DS"
   },
   {
     "for": "Monthly Map Updates",
@@ -72,11 +88,35 @@
     "designer": "Edu14463"
   },
   {
+    "for": "Opinion",
+    "filename": "Opinion-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Opinion-CC-500x330.png",
+    "height": 330,
+    "attachmentId": 82375,
+    "designer": "Master DS"
+  },
+  {
+    "for": "Editorial",
+    "filename": "Editorial-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Editorial-CC-500x328.png",
+    "height": 328,
+    "attachmentId": 82376,
+    "designer": "Mare"
+  },
+  {
     "for": "Philosophy",
     "filename": "Philosophy-CC.png",
     "src": "https://cparmies.org/wp-content/uploads/2026/07/Philosophy-CC-500x328.png",
     "height": 328,
     "attachmentId": 76188,
+    "designer": "Edu14463"
+  },
+  {
+    "for": "Satire",
+    "filename": "Satire-CC.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/12/Satire-CC-500x326.png",
+    "height": 326,
+    "attachmentId": 82377,
     "designer": "Edu14463"
   },
   {

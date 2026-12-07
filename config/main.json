@@ -11,7 +11,7 @@
     "Opinion-Editorial Writer"
   ],
   "postTypes": {
-    "Announcements": {
+    "Announcement": {
       "Media Members of the Month": null,
       "Media Update": "Media Update"
     },

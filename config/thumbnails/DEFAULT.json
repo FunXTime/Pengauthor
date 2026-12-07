@@ -1,5 +1,13 @@
 [
   {
+    "for": "Breaking News",
+    "filename": "Breaking-News.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/07/Breaking-News-500x328.png",
+    "height": 328,
+    "attachmentId": 76160,
+    "designer": "Koloway"
+  },
+  {
     "for": "Media Update",
     "filename": "Media-Update.png",
     "src": "https://cparmies.org/wp-content/uploads/2026/12/Media-Update-500x281.png",
@@ -14,14 +22,6 @@
     "height": 328,
     "attachmentId": 76167,
     "designer": "Dino"
-  },
-  {
-    "for": "Breaking News",
-    "filename": "Breaking-News.png",
-    "src": "https://cparmies.org/wp-content/uploads/2026/07/Breaking-News-500x328.png",
-    "height": 328,
-    "attachmentId": 76160,
-    "designer": "Koloway"
   },
   {
     "for": "Battle Report",
@@ -142,13 +142,5 @@
     "height": 281,
     "attachmentId": 76180,
     "designer": "Dino"
-  },
-  {
-    "for": "Community Reacts",
-    "filename": "Community-Reacts.png",
-    "src": "https://cparmies.org/wp-content/uploads/2026/07/Community-Reacts-500x281.png",
-    "height": 281,
-    "attachmentId": 76220,
-    "designer": "Wynn"
   }
 ]

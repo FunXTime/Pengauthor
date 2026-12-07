@@ -1,5 +1,13 @@
 [
   {
+    "for": "Breaking News",
+    "filename": "Breaking-News-HW.png",
+    "src": "https://cparmies.org/wp-content/uploads/2026/10/Breaking-News-HW-500x328.png",
+    "height": 328,
+    "attachmentId": 80748,
+    "designer": "Master DS"
+  },
+  {
     "for": "News Report",
     "filename": "News-Report-HW.png",
     "src": "https://cparmies.org/wp-content/uploads/2026/10/News-Report-HW-500x328.png",
@@ -13,14 +21,6 @@
     "src": "https://cparmies.org/wp-content/uploads/2026/10/Monthly-Map-Updates-HW-500x281.png",
     "height": 281,
     "attachmentId": 80511,
-    "designer": "Master DS"
-  },
-  {
-    "for": "Breaking News",
-    "filename": "Breaking-News-HW.png",
-    "src": "https://cparmies.org/wp-content/uploads/2026/10/Breaking-News-HW-500x328.png",
-    "height": 328,
-    "attachmentId": 80748,
     "designer": "Master DS"
   },
   {

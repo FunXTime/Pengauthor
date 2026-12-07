@@ -9,9 +9,12 @@ const nextConfig = {
       { source: "/re/:slug", destination: "/refine/:slug", permanent: true },
       { source: "/c/:slug", destination: "/colorize/:slug", permanent: true },
       { source: "/ch/:slug", destination: "/checkup/:slug", permanent: true },
+      { source: "/spottheerror/:slug", destination: "/spot-the-error/:slug", permanent: true },
       { source: "/ste/:slug", destination: "/spot-the-error/:slug", permanent: true },
+      { source: "/scorecalculator/:slug", destination: "/score-calculator/:slug", permanent: true },
       { source: "/sc/:slug", destination: "/score-calculator/:slug", permanent: true },
-      { source: "/n/:slug", destination: "/note/:slug", permanent: true }
+      { source: "/n/:slug", destination: "/note/:slug", permanent: true },
+      { source: "/d/:slug", destination: "/download/:slug", permanent: true }
     ];
   },
   reactCompiler: true,

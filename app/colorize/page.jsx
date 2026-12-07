@@ -31,7 +31,7 @@ export default function ColorizePage() {
       <div className="shrink-0">
         <h1>Colorize your post</h1>
         <p className="mt-2">
-          Automatically color the names of armies using this tool. Coloring organization and tournament names could be possible in the future.
+          Automatically color the names of armies, CPA departments, and organizations ("entities") using this tool.
         </p>
 
         <span className="mt-3 flex items-center gap-2 text-sm">
@@ -43,7 +43,7 @@ export default function ColorizePage() {
             className="h-4 w-4 shrink-0 accent-accent"
           />
           <label htmlFor="colorHeadings" className="text-sm">
-            Always color entities in headings
+            Color entities in headings too
           </label>
         </span>
       </div>
@@ -81,17 +81,17 @@ export default function ColorizePage() {
         <Infobox type="INFO">
           This colorization tool will…
           <br />
-          • Color and bold the first mention of each recognized army after the Read More tag
+          • Color and bold the first mention of each recognized entity after the Read More tag
           <br />
-          • Correct the capitalization of the army names throughout the post
+          • Correct the capitalization of the entities throughout the post
           <br />
-          • Correct the color of an army that has already been colored incorrectly
+          • Correct the color of an entity that has already been colored incorrectly
           <br />
-          • Remove coloring and bolding from subsequent mentions of an army
+          • Remove coloring and bolding from subsequent mentions of an entity
         </Infobox>
 
         <Infobox type="WARNING">
-          Cross-check whether the coloring was done successfully after the process. If you made a spelling error in your original post or used a variant army name, the army may not be recognized by the tool. In addition, bear in mind that colors are only applied after the Read More tag; not before that. Therefore, the Read More tag must be present for the tool to work!
+          Cross-check whether the coloring was done successfully after the process. If you made a spelling error in your original post or used a variant entity name, the entity may not be recognized by the tool. In addition, bear in mind that colors are only applied after the Read More tag; not before that. Therefore, the Read More tag must be present for the tool to work!
         </Infobox>
       </div>
     </div>
