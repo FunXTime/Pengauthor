@@ -114,33 +114,33 @@
 
   "Opinion": [
     { "name": "Opinion" },
-    { "name": "[Writer…]", "tip": "Use the name of the writer(s)" }
+    { "name": "[Writer…]", "tip": "Use the name(s) of the writer(s)" }
   ],
 
   "Editorial": [
     { "name": "Editorial" },
-    { "name": "[Writer…]", "tip": "Use the name of the writer(s)" }
+    { "name": "[Writer…]", "tip": "Use the name(s) of the writer(s)" }
   ],
 
   "Satire": [
     { "name": "Satire" },
-    { "name": "[Writer…]", "tip": "Use the name of the writer(s)" }
+    { "name": "[Writer…]", "tip": "Use the name(s) of the writer(s)" }
   ],
 
   "Philosophy": [
     { "name": "Philosophy" },
-    { "name": "[Writer…]", "tip": "Use the name of the writer(s)" }
+    { "name": "[Writer…]", "tip": "Use the name(s) of the writer(s)" }
   ],
 
   "Comic": [
     { "name": "Comic" },
-    { "name": "[Creator…]", "tip": "Use the name of the cartoonist(s)" },
+    { "name": "[Creator…]", "tip": "Use the name(s) of the cartoonist(s)" },
     { "name": "[Topic…]", "tip": "Use the topics or central themes of the post" }
   ],
 
   "Characterize That": [
     { "name": "Characterize That" },
-    { "name": "[Writer]", "tip": "Use the name of the writer(s)" },
+    { "name": "[Writer]", "tip": "Use the name(s) of the writer(s)" },
     { "name": "[Army Names…]", "tip": "Use the names of the armies characterized" },
     { "name": "[Army Short Names…]", "tip": "Use the short names of the armies characterized" },
     { "name": "[Topic]", "tip": "Use the topics or central themes of the post" }
@@ -148,8 +148,8 @@
 
   "Flag Frenzy": [
     { "name": "Flag Frenzy" },
-    { "name": "[Writer]", "tip": "Use the name of the writer(s)" },
-    { "name": "[Army Name]", "tip": "Use the name of the flag's army" },
+    { "name": "[Writer]", "tip": "Use the name(s) of the writer(s)" },
+    { "name": "[Army Name]", "tip": "Use the name(s) of the flag's army" },
     { "name": "[Army Short Name]", "tip": "Use the short name of the flag's army" },
     { "name": "[Designer…]", "tip": "Use the flag designer name(s) who designed the flag" }
   ],
@@ -169,6 +169,6 @@
   "default": [],
 
   "interviewee": [
-    { "name": "[Interviewee…]", "tip": "Use the name of the person(s) you interviewed" }
+    { "name": "[Interviewee…]", "tip": "Use the name(s) of the person(s) you interviewed" }
   ]
 }
